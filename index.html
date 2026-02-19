@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scientific Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button onclick="toggleDarkMode()" class="theme-toggle">🌙</button>
+
+<div class="container">
+  <div class="calc">
+    <div class="header">
+      <h2>Scientific Calculator</h2>
+    </div>
+    <input type="text" id="display" readonly>
+
+    <div class="memory-display">
+      <span>Memory: <span id="memoryValue">0</span></span>
+    </div>
+
+    <div class="btns">
+      <button onclick="clr()" class="clr">C</button>
+      <button onclick="deleteLast()" class="del">DEL</button>
+      <button onclick="add('(')">(</button>
+      <button onclick="add(')')">)</button>
+
+      <button onclick="memAdd()" class="mem">M+</button>
+      <button onclick="memSub()" class="mem">M-</button>
+      <button onclick="memRecall()" class="mem">MR</button>
+      <button onclick="memClear()" class="mem">MC</button>
+
+      <button onclick="sin()">sin</button>
+      <button onclick="cos()">cos</button>
+      <button onclick="tan()">tan</button>
+      <button onclick="add('/')" class="op">÷</button>
+
+      <button onclick="logarithm()">log</button>
+      <button onclick="factorial()">n!</button>
+      <button onclick="percentage()">%</button>
+      <button onclick="add('*')" class="op">×</button>
+
+      <button onclick="add('7')">7</button>
+      <button onclick="add('8')">8</button>
+      <button onclick="add('9')">9</button>
+      <button onclick="add('-')" class="op">−</button>
+
+      <button onclick="add('4')">4</button>
+      <button onclick="add('5')">5</button>
+      <button onclick="add('6')">6</button>
+      <button onclick="add('+')" class="op">+</button>
+
+      <button onclick="add('1')">1</button>
+      <button onclick="add('2')">2</button>
+      <button onclick="add('3')">3</button>
+      <button onclick="sqrt()">√</button>
+
+      <button onclick="add('0')">0</button>
+      <button onclick="add('.')">.</button>
+      <button onclick="pow()">x²</button>
+      <button onclick="calc()" class="op equals">=</button>
+    </div>
+  </div>
+
+  <div class="history-panel">
+    <h3>History</h3>
+    <div id="historyList" class="history-list"></div>
+    <button onclick="clearHistory()" class="clear-hist">Clear History</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
